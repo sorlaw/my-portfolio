@@ -1,81 +1,107 @@
-.section {
-    padding: 8rem 2rem;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.label {
-    display: block;
-    font-size: 0.9rem;
-    font-weight: 600;
-    letter-spacing: 0.15em;
-    color: var(--primary);
-    margin-bottom: 1rem;
-    text-transform: uppercase;
-}
-
-.title {
-    font-size: clamp(2.5rem, 5vw, 4rem);
-    font-weight: 800;
-    line-height: 1.1;
-    margin-bottom: 4rem;
-}
-
-.highlight {
-    background: linear-gradient(to right, var(--primary), var(--secondary));
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+.about {
+  background: linear-gradient(180deg, transparent, rgba(124, 108, 255, 0.05) 50%, transparent);
 }
 
 .grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 4rem;
-    align-items: start;
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 48px;
+  align-items: start;
 }
 
-.text {
-    font-size: 1.25rem;
-    line-height: 1.7;
-    color: var(--muted);
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
+.copy {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 1.03rem;
 }
 
-.skillTitle {
-    font-size: 1.5rem;
-    font-weight: 700;
-    margin-bottom: 2rem;
-    color: var(--foreground);
+.copy strong {
+  color: var(--text);
+  font-weight: 600;
 }
 
-.skillList {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1rem;
+.quoteCard {
+  position: relative;
+  padding: 24px 26px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: linear-gradient(140deg, rgba(124, 108, 255, 0.14), rgba(56, 189, 248, 0.07));
+  margin-bottom: 8px;
 }
 
-.skillTag {
-    padding: 0.75rem 1.5rem;
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    border-radius: 100px;
-    font-size: 0.9rem;
-    color: var(--muted);
-    transition: all 0.3s ease;
-    cursor: default;
+.quoteIcon {
+  color: var(--accent-2);
+  margin-bottom: 10px;
 }
 
-.skillTag:hover {
-    border-color: var(--primary);
-    color: var(--primary);
-    background: rgba(0, 242, 255, 0.05);
-    transform: translateY(-2px);
+.quote {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--text);
+  letter-spacing: -0.01em;
+  font-style: italic;
+}
+
+.quoteSource {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.82rem;
+  color: var(--muted);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.statCard {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 24px 22px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-4px);
+  border-color: rgba(124, 108, 255, 0.45);
+  background: var(--surface-strong);
+}
+
+.statValue {
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  background: var(--gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  line-height: 1.1;
+}
+
+.statLabel {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.45;
 }
 
 @media (max-width: 900px) {
-    .grid {
-        grid-template-columns: 1fr;
-        gap: 3rem;
-    }
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stats {
+    grid-template-columns: 1fr;
+  }
 }

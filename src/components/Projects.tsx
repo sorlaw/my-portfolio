@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Github, Languages, Server, Sparkles } from "lucide-react";
+import { ArrowUpRight, Github, Languages, Navigation, Server, Sparkles } from "lucide-react";
 import type { ComponentType } from "react";
 import styles from "@/styles/Projects.module.css";
 
@@ -17,6 +17,14 @@ type Project = {
 };
 
 const projects: Project[] = [
+  {
+    title: "navigasi-jawa",
+    description:
+      "Android navigation app with Indonesian turn-by-turn guidance — self-hosted Valhalla routing over OSM Java data, MapLibre maps, spoken instructions, alternative route picks and dark mode.",
+    repo: "https://github.com/sorlaw/navigasi-jawa",
+    tags: ["React Native", "Expo", "Valhalla", "MapLibre"],
+    icon: Navigation,
+  },
   {
     title: "myFinance",
     description:

@@ -31,7 +31,7 @@ const projects: Project[] = [
       "Mobile app for money management: monthly reports, income & expense tracking, daily spending charts and category insights — built with Expo.",
     repo: "https://github.com/sorlaw/myFinance",
     tags: ["React Native", "Expo", "TypeScript"],
-    image: "/my-portfolio/project-2.jpg",
+    image: "/project-2.jpg",
     icon: Sparkles,
   },
   {
@@ -40,7 +40,7 @@ const projects: Project[] = [
       "Human Resource Management Mobile Application — employee attendance, clock-in/clock-out, work hours and leave balance in one clean mobile experience.",
     repo: "https://github.com/sorlaw/hrm-app",
     tags: ["React Native", "Mobile", "HR"],
-    image: "/my-portfolio/project-3.jpg",
+    image: "/project-3.jpg",
     icon: Server,
   },
   {
@@ -49,7 +49,7 @@ const projects: Project[] = [
       "Crypto Trading Journal — track total trades, PnL, win rate and profit factor, with performance summaries so every trade tells a story.",
     repo: "https://github.com/sorlaw/crypto-trade-trace",
     tags: ["React", "TypeScript", "Dashboard"],
-    image: "/my-portfolio/project-1.png",
+    image: "/project-1.png",
     icon: Sparkles,
   },
   {

@@ -12,12 +12,12 @@ export const metadata: Metadata = {
   title: "Putra Jangjaya — Frontend Developer",
   description:
     "Frontend Developer (React, TypeScript, React Native) | Building Banking & Fintech Applications at PT Savvyware Teknologi Indonesia.",
-  metadataBase: new URL("https://sorlaw.github.io"),
+  metadataBase: new URL("https://putrajangjaya.vercel.app"),
   openGraph: {
     title: "Putra Jangjaya — Frontend Developer",
     description:
       "Frontend Developer (React, TypeScript, React Native) | Building Banking & Fintech Applications at PT Savvyware Teknologi Indonesia.",
-    url: "https://sorlaw.github.io/my-portfolio/",
+    url: "https://putrajangjaya.vercel.app/",
     siteName: "Putra Jangjaya",
     locale: "en_US",
     type: "website",
